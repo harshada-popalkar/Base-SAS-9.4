@@ -1,0 +1,84 @@
+                                                   The Jenner System               08:32 Monday, November 30, 2026     1
+
+                                    Obs    Status    Sex       Systolic    Diastolic
+
+                                     1     Alive     Female       124          78
+                                     2     Alive     Male         134          82
+                                     3     Alive     Male         128          76
+                                     4     Alive     Female       118          72
+                                     5     Alive     Male         130          80
+
+
+                                                   The Jenner System               08:32 Monday, November 30, 2026     2
+
+------------------------------------------------- Team name=Baltimore --------------------------------------------------
+
+                                                       n       n       n      n
+                                 Obs    Team         Hits    Runs    Home    RBI    nBB
+
+                                  1     Baltimore     177     98      25      81     70
+
+                                                   The Jenner System               08:32 Monday, November 30, 2026     3
+
+--------------------------------------------------- Team name=Boston ---------------------------------------------------
+
+                                                     n       n       n      n
+                                  Obs    Team      Hits    Runs    Home    RBI    nBB
+
+                                   2     Boston     207     107      8      71    105
+
+                                                   The Jenner System               08:32 Monday, November 30, 2026     4
+
+------------------------------------------------- Team name=Minnesota --------------------------------------------------
+
+                                                       n       n       n      n
+                                 Obs    Team         Hits    Runs    Home    RBI    nBB
+
+                                  3     Minnesota     223     119     31      96     34
+
+                                                   The Jenner System               08:32 Monday, November 30, 2026     5
+
+-------------------------------------------------- Team name=New York --------------------------------------------------
+
+                                                      n       n       n      n
+                                 Obs    Team        Hits    Runs    Home    RBI    nBB
+
+                                  4     New York     238     117     31     113     53
+
+                                                   The Jenner System               08:32 Monday, November 30, 2026     6
+
+------------------------------------------------- Team name=San Diego --------------------------------------------------
+
+                                                       n       n       n      n
+                                 Obs    Team         Hits    Runs    Home    RBI    nBB
+
+                                  5     San Diego     211     107     14      59     52
+
+
+                                              Temporarily Assigning Labels         08:32 Monday, November 30, 2026     7
+
+                                                                              Runs
+                                                         Number     Home     batted
+                                                Hits       of       runs       in       Walks
+                           Obs    Team Name    (1986)     runs     (1986)    (1986)    (1986)
+
+                            1     Boston         207       107        8         71       105
+                            2     New York       238       117       31        113        53
+                            3     Minnesota      223       119       31         96        34
+                            4     San Diego      211       107       14         59        52
+                            5     Baltimore      177        98       25         81        70
+
+
+                                              Permanently Assigned Labels          08:32 Monday, November 30, 2026     8
+
+                                                          Total               Runs
+                                                         Number     Home     batted
+                                                Hits       of       runs       in       Walks
+                           Obs    Team Name    (1986)     runs     (1986)    (1986)    (1986)
+
+                            1     Boston         207       107        8         71       105
+                            2     New York       238       117       31        113        53
+                            3     Minnesota      223       119       31         96        34
+                            4     San Diego      211       107       14         59        52
+                            5     Baltimore      177        98       25         81        70
+

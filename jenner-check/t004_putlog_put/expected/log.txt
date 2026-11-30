@@ -1,0 +1,59 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *PUTLOG Statement;
+5          options obs=2;
+NOTE: Option OBS changed to 2.
+6          data putlog;
+7          set sashelp.birthwgt ;
+8          putlog AgeGroup= Death= ;
+9          run;
+NOTE: DATA WORK.PUTLOG
+
+AgeGroup=2 Death=No
+AgeGroup=3 Death=No
+
+NOTE: There were 2 observations read from the data set SASHELP.BIRTHWGT.
+NOTE: The data set WORK.PUTLOG has 2 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+10
+11         *Using the PUT Statement;
+12         options obs=2;
+NOTE: Option OBS changed to 2.
+13         data putlog;
+14         set sashelp.birthwgt ;
+15         put'Note';
+16
+17         *Conditional Processing;
+18         options obs=30;
+19         data log;
+NOTE: DATA WORK.PUTLOG
+
+Note
+Note
+
+NOTE: There were 2 observations read from the data set SASHELP.BIRTHWGT.
+NOTE: The data set WORK.PUTLOG has 2 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+20         set sashelp.birthwgt ;
+21         if AgeGroup = 1 then put "children's data";
+22         run;
+NOTE: DATA WORK.LOG
+
+children's data
+children's data
+children's data
+children's data
+children's data
+children's data
+
+NOTE: There were 30 observations read from the data set SASHELP.BIRTHWGT.
+NOTE: The data set WORK.LOG has 30 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

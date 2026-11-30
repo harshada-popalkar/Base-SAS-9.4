@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_freq",
+  "source_file": "PROC_MEANS & PROC_FREQ.sas",
+  "source_blob_sha": "b2cbafe9bd0075ac1c2717543e79b3273ae60af3",
+  "source_commit": "3823d755275e6821b5d4224d8af8de45ffaabce9",
+  "notes": "Script copied byte-identical; uses only SASHELP data, no edits."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_print",
+  "source_file": "PROC_PRINT.sas",
+  "source_blob_sha": "e5c2f08e48b16026c7ab567a5e2b61b2c9b0ef31",
+  "source_commit": "3823d755275e6821b5d4224d8af8de45ffaabce9",
+  "notes": "Script copied byte-identical; uses only SASHELP data, no edits."
+}
