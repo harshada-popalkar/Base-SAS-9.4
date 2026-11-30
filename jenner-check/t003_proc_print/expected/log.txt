@@ -1,0 +1,128 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data report;
+5          set sashelp.heart;
+6
+7          *Creating a Basic Report;
+8          proc print data=report noobs;
+NOTE: DATA WORK.REPORT
+
+
+NOTE: There were 50 observations read from the data set SASHELP.HEART.
+NOTE: The data set WORK.REPORT has 50 observations and 17 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+9          var Status Sex Systolic Diastolic ;
+10         id Status ;
+11         Where( (Systolic >80 and Diastolic >150) and Sex='Female' ) and
+12         Status contains 'Dead';
+13         run;
+NOTE: PROC PRINT data=WORK.REPORT
+
+NOTE: No observations were selected from data set WORK.REPORT.
+14
+15         *Sorting Data ;
+16         proc sort data=report out=sort_report;
+17         by Status;
+18         run;
+NOTE: PROC SORT data=WORK.REPORT
+
+NOTE: There were 50 observations read from the data set WORK.REPORT.
+NOTE: The data set WORK.SORT_REPORT has 50 observations and 17 variables.
+NOTE: PROC SORT statement used.
+19         options obs=5 ;
+NOTE: Option OBS changed to 5.
+20         proc print data= sort_report;
+21         var Status Sex Systolic Diastolic ;
+22         run;
+NOTE: PROC PRINT data=WORK.SORT_REPORT
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+23
+24         *Generating Column Totals;
+25         data total;
+26         set sashelp.baseball;
+27
+28         proc print data= total;
+NOTE: DATA WORK.TOTAL
+
+
+NOTE: There were 5 observations read from the data set SASHELP.BASEBALL.
+NOTE: The data set WORK.TOTAL has 5 observations and 24 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29         var Div Team nHits nRuns nHome nRBI nBB ;
+30         where Team ='Cleveland';
+31         sum nHits nRuns nHome nRBI nBB ;
+32         run;
+NOTE: PROC PRINT data=WORK.TOTAL
+
+NOTE: No observations were selected from data set WORK.TOTAL.
+33
+34         */PAGEBY;
+35         options obs=10;
+NOTE: Option OBS changed to 10.
+36         proc sort data= total out= tre;
+37         by Team ;
+38         run;
+NOTE: PROC SORT data=WORK.TOTAL
+
+NOTE: There were 5 observations read from the data set WORK.TOTAL.
+NOTE: The data set WORK.TRE has 5 observations and 24 variables.
+NOTE: PROC SORT statement used.
+39         proc print data= tre;
+40         var Team nHits nRuns nHome nRBI nBB ;
+41         by Team ;
+42         pageby Team ;
+43         run;
+NOTE: PROC PRINT data=WORK.TRE
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+44
+45         *Temporarily Assigning Labels to Variables;
+46         title 'Temporarily Assigning Labels';
+47         options obs=10;
+NOTE: Option OBS changed to 10.
+48         proc print data= total label;
+49         label nRuns = 'Number of runs'
+50         	Team ='Team Name';
+51         var Team nHits nRuns nHome nRBI nBB ;
+52         run;
+NOTE: PROC PRINT data=WORK.TOTAL
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+53         title;
+54
+55         *Using Permanently Assigned Labels;
+56         title1 'Permanently Assigned Labels';
+57         options obs=10;
+NOTE: Option OBS changed to 10.
+58         data  new ;
+59         set total;
+60         label nRuns = ' Total Number of runs'
+61         	Team ='Team Name';
+62         run ;
+NOTE: DATA WORK.NEW
+
+
+NOTE: There were 5 observations read from the data set WORK.TOTAL.
+NOTE: The data set WORK.NEW has 5 observations and 24 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+63         proc print data= new label ;
+64         var Team nHits nRuns nHome nRBI nBB ;
+65         run;
+NOTE: PROC PRINT data=WORK.NEW
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+66         title1;
+67
+68
+69
+70
+71

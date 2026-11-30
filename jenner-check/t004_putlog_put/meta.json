@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_putlog_put",
+  "source_file": "PUTLOG_&_PUT 1.sas",
+  "source_blob_sha": "142f56f7a2474fcd0dd3ce242581946155f6250c",
+  "source_commit": "3823d755275e6821b5d4224d8af8de45ffaabce9",
+  "notes": "Script copied byte-identical; uses only SASHELP data, no edits."
+}
